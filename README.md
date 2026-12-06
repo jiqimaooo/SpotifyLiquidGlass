@@ -97,8 +97,8 @@
 
 ### 一键构建
 ```bash
-git clone https://github.com/jiqimaooo/SpotifyLiquidGlass.git "Spotify++ 液体玻璃"
-cd "Spotify++ 液体玻璃"
+git clone https://github.com/jiqimaooo/SpotifyLiquidGlass.git
+cd SpotifyLiquidGlass
 chmod +x scripts/build.sh
 ./scripts/build.sh
 ```
@@ -110,7 +110,7 @@ chmod +x scripts/build.sh
 ## 项目结构
 
 ```text
-Spotify++ 液体玻璃/
+SpotifyLiquidGlass/
 ├── src/
 │   └── SpotifyLiquidGlass.m       # 核心插件源码（单文件零外部依赖）
 ├── scripts/
