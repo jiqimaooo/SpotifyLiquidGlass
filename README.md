@@ -11,6 +11,32 @@
 
 ---
 
+## 效果展示
+
+### 浅色模式 · 原生液态玻璃（跟随系统自动切换）
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/light-home.png" width="200" alt="浅色主页" /><br /><sub><b>浅色主页</b><br />等宽液态玻璃播放条 & 悬浮底栏</sub></td>
+    <td align="center"><img src="docs/screenshots/light-create.png" width="200" alt="浅色悬浮创建卡片" /><br /><sub><b>悬浮「创建」卡片</b><br />单层液态玻璃 · 清晰透出底栏</sub></td>
+    <td align="center"><img src="docs/screenshots/light-playlist.png" width="200" alt="浅色歌单详情页" /><br /><sub><b>歌单详情页</b><br />莫兰迪浅彩氛围渐变头</sub></td>
+    <td align="center"><img src="docs/screenshots/light-browse.png" width="200" alt="浅色搜索页" /><br /><sub><b>搜索分类页</b><br />彩色大卡雪白文字精准保护</sub></td>
+  </tr>
+</table>
+
+### 深色模式 & 全屏播放页
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/dark-home.png" width="200" alt="深色主页" /><br /><sub><b>深色主页</b><br />纯黑画布 · 原生暗色液态玻璃</sub></td>
+    <td align="center"><img src="docs/screenshots/dark-create.png" width="200" alt="深色悬浮创建卡片" /><br /><sub><b>深色「创建」卡片</b><br />单层悬浮卡片 · 清晰透出底栏</sub></td>
+    <td align="center"><img src="docs/screenshots/dark-playlist.png" width="200" alt="深色歌单详情页" /><br /><sub><b>深色歌单页</b><br />100% 无损保留原版深彩渐变</sub></td>
+    <td align="center"><img src="docs/screenshots/full-player.png" width="200" alt="沉浸全屏播放页" /><br /><sub><b>沉浸全屏播放页</b><br />双模式下均完整保护原版封面底</sub></td>
+  </tr>
+</table>
+
+---
+
 ## 核心特性
 
 ### 1. 原生苹果液态玻璃质感统一
@@ -89,6 +115,8 @@ Spotify++ 液体玻璃/
 │   └── SpotifyLiquidGlass.m       # 核心插件源码（单文件零外部依赖）
 ├── scripts/
 │   └── build.sh                   # 一键编译 arm64 .dylib 构建脚本
+├── docs/
+│   └── screenshots/               # 浅色 / 深色真机展示效果图
 ├── .github/
 │   └── workflows/
 │       └── build.yml              # GitHub Actions 自动构建与 Release 工作流

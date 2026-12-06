@@ -8,8 +8,9 @@ build/
 .DS_Store
 ._*
 
-# 临时日志与调试截图
+# 临时日志与调试截图（保留 docs/screenshots 展示图）
 *.log
 *.ips
 *.png
 *.jpg
+!docs/screenshots/*.png
