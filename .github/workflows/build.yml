@@ -1,0 +1,39 @@
+name: 构建 SpotifyLiquidGlass 动态库
+
+on:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: 编译 arm64 iOS 动态库
+    runs-on: macos-latest
+
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 执行编译脚本
+        run: |
+          chmod +x scripts/build.sh
+          ./scripts/build.sh
+
+      - name: 上传构建产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: SpotifyLiquidGlass-arm64
+          path: build/SpotifyLiquidGlass.dylib
+
+      - name: 发布 Release 附件（仅 Tag 触发）
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/SpotifyLiquidGlass.dylib
+          generate_release_notes: true
