@@ -9,7 +9,7 @@
 > [!WARNING]
 > **项目已弃用 · 不再维护（Deprecated / Unmaintained）**
 >
-> 鉴于社区已有更成熟且持续活跃维护的同类开源项目，本项目现已**弃用并停止维护**，后续不再提供新版本适配、功能更新或问题修复。本仓库仍保留公开，仅作为技术学习与历史参考。
+> 鉴于社区已有更成熟且持续活跃维护的同类开源项目，本项目现已**弃用并停止维护**，后续不再提供新版本适配、功能更新或问题修复。个人后续改动与维护已迁移至 Fork 仓库：[**jiqimaooo/EeveeSpotifyReincarnated**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated)。本仓库仍保留公开，仅作为技术学习与历史参考。
 
 为运行于 **iOS 26/27（iPhone）** 与 **iPadOS 26/27（iPad）** 的 Spotify 客户端打造的原生 **Apple 液态玻璃（Liquid Glass）** 美化与交互增强插件（`.dylib`）。
 
