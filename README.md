@@ -1,9 +1,15 @@
 # Spotify++ 液体玻璃 (SpotifyLiquidGlass)
 
+[![Status](https://img.shields.io/badge/状态-已弃用%20%2F%20停止维护-red?style=flat-square)](#)
 [![Platform](https://img.shields.io/badge/平台-iOS%2026%2F27%20%7C%20iPadOS%2026%2F27-000000?style=flat-square&logo=apple)](#)
 [![Architecture](https://img.shields.io/badge/架构-arm64%20动态库-1DB954?style=flat-square)](#)
 [![Dependencies](https://img.shields.io/badge/外部依赖-零依赖%20(纯%20ObjC%20Runtime)-blue?style=flat-square)](#)
 [![License](https://img.shields.io/badge/开源协议-MIT-green?style=flat-square)](LICENSE)
+
+> [!WARNING]
+> **项目已弃用 · 不再维护（Deprecated / Unmaintained）**
+>
+> 鉴于社区已有更成熟且持续活跃维护的同类开源项目，本项目现已**弃用并停止维护**，后续不再提供新版本适配、功能更新或问题修复。本仓库仍保留公开，仅作为技术学习与历史参考。
 
 为运行于 **iOS 26/27（iPhone）** 与 **iPadOS 26/27（iPad）** 的 Spotify 客户端打造的原生 **Apple 液态玻璃（Liquid Glass）** 美化与交互增强插件（`.dylib`）。
 
